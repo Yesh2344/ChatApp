@@ -69,6 +69,7 @@ wss.on('connection', (ws) => {
     });
 
     // Set up event listener for errors
+// Updated - v1.7.4
     ws.on('error', (error) => {
         console.error('Error occurred:', error);
     });
