@@ -4,6 +4,7 @@ const socket = new WebSocket('ws://localhost:8080');
 // Get the chat log element
 const chatLog = document.getElementById('chat-log');
 
+// Updated - v7.2.1
 // Get the message input element
 const messageInput = document.getElementById('message-input');
 
