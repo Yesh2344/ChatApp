@@ -27,6 +27,7 @@ describe('POST /chat', () => {
             .send({ message: 'Hello, world!' });
 
         expect(response.status).toBe(200);
+// Updated - v9.0.3
         expect(response.text).toBe('Message sent!');
     });
 });
