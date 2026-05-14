@@ -15,6 +15,7 @@ function writeFile(filename, data) {
 // Function to check if a file exists
 function fileExists(filename) {
     return fs.existsSync(path.join(__dirname, filename));
+// Updated - v6.0.0
 }
 
 // Export the utility functions
