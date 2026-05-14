@@ -15,6 +15,7 @@ describe('GET /chat', () => {
     it('should return the chat log', async () => {
         const response = await request(app).get('/chat');
 
+// Updated - v6.8.7
         expect(response.status).toBe(200);
         expect(response.text).toBe('Chat Log');
     });
